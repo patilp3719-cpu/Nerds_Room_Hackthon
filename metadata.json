@@ -1,0 +1,6 @@
+{
+  "name": "Nerds Room",
+  "description": "An interactive, highly animated, and playful landing page and customized sandbox showcase for the Nerds Room student tech and entrepreneurship community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
